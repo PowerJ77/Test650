@@ -1,0 +1,230 @@
+SchoolYear,RaceID,RaceCode,RaceCodeDescription,RaceSummaryDescription,StudentCount
+2024,234,N36,Alaska Native Write in,American Indian/Alaskan Native,2668
+2024,235,N37,American Indian Write in,American Indian/Alaskan Native,14050
+2024,198,N00,American Indian/Alaskan Native,American Indian/Alaskan Native,20866
+2024,199,N01,Chinook Tribe,American Indian/Alaskan Native,282
+2024,200,N02,Confederated Tribes and Bands of the Yakama Nation,American Indian/Alaskan Native,2691
+2024,201,N03,Confederated Tribes of the Chehalis Reservation,American Indian/Alaskan Native,353
+2024,202,N04,Confederated Tribes of the Colville Reservation,American Indian/Alaskan Native,2498
+2024,203,N05,Cowlitz Indian Tribe,American Indian/Alaskan Native,737
+2024,204,N06,Duwamish Tribe,American Indian/Alaskan Native,82
+2024,205,N07,Hoh Indian Tribe,American Indian/Alaskan Native,168
+2024,206,N08,Jamestown S'Klallam Tribe,American Indian/Alaskan Native,178
+2024,207,N09,Kalispel Indian Community of the Kalispel Reservation,American Indian/Alaskan Native,239
+2024,208,N10,Kikiallus Indian Nation,American Indian/Alaskan Native,31
+2024,209,N11,Lower Elwha Tribal Community,American Indian/Alaskan Native,349
+2024,210,N12,Lummi Tribe of the Lummi Reservation,American Indian/Alaskan Native,1459
+2024,211,N13,Makah Indian Tribe of the Makah Indian Reservation,American Indian/Alaskan Native,870
+2024,212,N14,Marietta Band of Nooksack Tribe,American Indian/Alaskan Native,30
+2024,213,N15,Muckleshoot Indian Tribe,American Indian/Alaskan Native,916
+2024,214,N16,Nisqually Indian Tribe,American Indian/Alaskan Native,375
+2024,215,N17,Nooksack Indian Tribe of Washington,American Indian/Alaskan Native,459
+2024,216,N18,Port Gamble S'Klallam Tribe,American Indian/Alaskan Native,371
+2024,217,N19,Puyallup Tribe of Puyallup Reservation,American Indian/Alaskan Native,1622
+2024,218,N20,Quileute Tribe of the Quileute Reservation,American Indian/Alaskan Native,329
+2024,219,N21,Quinault Indian Nation,American Indian/Alaskan Native,1050
+2024,220,N22,Samish Indian Nation,American Indian/Alaskan Native,215
+2024,221,N23,Sauk-Suiattle Indian Tribe of Washington,American Indian/Alaskan Native,130
+2024,222,N24,Shoalwater Bay Indian Tribe of the Shoalwater Bay Indian Reservation,American Indian/Alaskan Native,92
+2024,223,N25,Skokomish Indian Tribe,American Indian/Alaskan Native,340
+2024,224,N26,Snohomish Tribe,American Indian/Alaskan Native,94
+2024,225,N27,Snoqualmie Indian Tribe,American Indian/Alaskan Native,229
+2024,226,N28,Snoqualmoo Tribe,American Indian/Alaskan Native,41
+2024,227,N29,Spokane Tribe of the Spokane Reservation,American Indian/Alaskan Native,1010
+2024,228,N30,Squaxin Island Tribe of the Squaxin Island Reservation,American Indian/Alaskan Native,346
+2024,229,N31,Steilacoom Tribe,American Indian/Alaskan Native,87
+2024,230,N32,Stillaguamish Tribe of Indians of Washington,American Indian/Alaskan Native,111
+2024,231,N33,Suquamish Indian Tribe of the Port Madison Reservation,American Indian/Alaskan Native,307
+2024,232,N34,Swinomish Indian Tribal Community,American Indian/Alaskan Native,332
+2024,233,N35,Tulalip Tribes of Washington,American Indian/Alaskan Native,1323
+2024,289,N38,Upper Skagit,American Indian/Alaskan Native,65
+2024,236,A00,Asian,Asian,34707
+2024,237,A01,Asian Indian,Asian,28762
+2024,263,A27,Asian Write in,Asian,5141
+2024,238,A02,Bangladeshi,Asian,445
+2024,239,A03,Bhutanese,Asian,111
+2024,240,A04,Burmese/Myanmar,Asian,573
+2024,241,A05,Cambodian/Khmer,Asian,7262
+2024,242,A06,Cham,Asian,359
+2024,243,A07,Chinese,Asian,23186
+2024,244,A08,Filipino,Asian,31994
+2024,245,A09,Hmong,Asian,1022
+2024,246,A10,Indonesian,Asian,1236
+2024,247,A11,Japanese,Asian,12470
+2024,248,A12,Korean,Asian,14373
+2024,249,A13,Lao,Asian,2857
+2024,250,A14,Malaysian,Asian,461
+2024,251,A15,Mien,Asian,314
+2024,252,A16,Mongolian,Asian,509
+2024,253,A17,Nepali,Asian,572
+2024,254,A18,Okinawan,Asian,307
+2024,255,A19,Pakistani,Asian,1784
+2024,256,A20,Punjabi,Asian,2146
+2024,257,A21,Singaporean,Asian,292
+2024,258,A22,Sri Lankan,Asian,273
+2024,259,A23,Taiwanese,Asian,3240
+2024,260,A24,Thai,Asian,3001
+2024,261,A25,Tibetan,Asian,151
+2024,262,A26,Vietnamese,Asian,15222
+2024,61,B01,African American,Black/African American,21303
+2024,62,B02,African Canadian,Black/African American,193
+2024,81,B21,Angolan,Black/African American,254
+2024,63,B03,Anguillan,Black/African American,50
+2024,64,B04,Antiguan,Black/African American,79
+2024,114,B54,Argentine,Black/African American,373
+2024,65,B05,Bahamian,Black/African American,110
+2024,66,B06,Barbadian,Black/African American,122
+2024,67,B07,Barthelemois/Barthelemoises (Saint Barthelemy),Black/African American,38
+2024,115,B55,Belizean,Black/African American,196
+2024,144,B84,Beninese,Black/African American,79
+2024,145,B85,Bissau-Guinean,Black/African American,39
+2024,161,C02,Black Write in,Black/African American,2309
+2024,60,B00,Black/African-American,Black/African American,78987
+2024,116,B56,Bolivian,Black/African American,224
+2024,138,B78,Botswanan,Black/African American,53
+2024,117,B57,Brazilian,Black/African American,1469
+2024,68,B08,British Virgin Islander,Black/African American,75
+2024,146,B86,Burkinabe (Burkina Faso),Black/African American,93
+2024,92,B32,Burundian,Black/African American,107
+2024,147,B87,Cabo Verdean,Black/African American,79
+2024,82,B22,Cameroonian,Black/African American,200
+2024,80,B20,Caribbean Write in,Black/African American,539
+2024,69,B09,Caymanian (Cayman Island),Black/African American,41
+2024,83,B23,Central African (Central African Republic),Black/African American,94
+2024,91,B31,Central African Write in,Black/African American,86
+2024,84,B24,Chadian,Black/African American,53
+2024,118,B58,Chilean,Black/African American,500
+2024,119,B59,Colombian,Black/African American,1465
+2024,93,B33,Comoran,Black/African American,38
+2024,86,B26,Congolese (Democratic Republic of the Congo),Black/African American,543
+2024,85,B25,Congolese (Republic of the Congo),Black/African American,217
+2024,120,B60,Costa Rican,Black/African American,349
+2024,70,B10,Cuba Dominican,Black/African American,443
+2024,94,B34,Djiboutian,Black/African American,63
+2024,71,B11,Dominican (Dominican Republic),Black/African American,678
+2024,72,B12,Dutch Antillean (Netherlands Antilles),Black/African American,145
+2024,113,B53,East African Write in,Black/African American,282
+2024,121,B61,Ecuadorian,Black/African American,552
+2024,122,B62,El Salvadoran,Black/African American,4203
+2024,87,B27,Equatorial Guinean,Black/African American,41
+2024,95,B35,Eritrean,Black/African American,1123
+2024,96,B36,Ethiopian,Black/African American,3484
+2024,123,B63,Falkland Islander,Black/African American,45
+2024,124,B64,French Guianese,Black/African American,59
+2024,88,B28,Gabonese,Black/African American,40
+2024,149,B89,Gambian,Black/African American,476
+2024,150,B90,Ghanaian,Black/African American,381
+2024,73,B13,Grenadian,Black/African American,66
+2024,74,B14,Guadeloupian,Black/African American,85
+2024,125,B65,Guatemalan,Black/African American,4569
+2024,126,B66,Guyanese,Black/African American,135
+2024,75,B15,Haitian,Black/African American,651
+2024,127,B67,Honduran,Black/African American,3108
+2024,148,B88,Ivorian (Cote d'lvoire),Black/African American,126
+2024,76,B16,Jamaican,Black/African American,977
+2024,97,B37,Kenyan,Black/African American,1254
+2024,137,B77,Latin American Write in,Black/African American,3474
+2024,151,B91,Liberian,Black/African American,182
+2024,101,B41,Mahoran (Mayotte),Black/African American,32
+2024,98,B38,Malagasy (Madagascar),Black/African American,58
+2024,99,B39,Malawian,Black/African American,83
+2024,152,B92,Malian,Black/African American,103
+2024,77,B17,Martiniquais/Martiniquaise,Black/African American,41
+2024,153,B93,Mauritanian,Black/African American,41
+2024,100,B40,Mauritian (Mauritius),Black/African American,55
+2024,128,B68,Mexican,Black/African American,77466
+2024,78,B18,Montserratian,Black/African American,37
+2024,139,B79,Mosotho (Lesotho),Black/African American,36
+2024,102,B42,Mozambican,Black/African American,41
+2024,140,B80,Namibian,Black/African American,63
+2024,129,B69,Nicaraguan,Black/African American,803
+2024,155,B95,Nigerian (Nigeria),Black/African American,799
+2024,154,B94,Nigerien (Niger),Black/African American,85
+2024,130,B70,Panamanian,Black/African American,446
+2024,131,B71,Paraguayan,Black/African American,51
+2024,132,B72,Peruvian,Black/African American,1149
+2024,90,B30,Principe,Black/African American,37
+2024,79,B19,Puerto Rican,Black/African American,3290
+2024,103,B43,Reunionese,Black/African American,31
+2024,104,B44,Rwandan,Black/African American,117
+2024,156,B96,Saint Helenian,Black/African American,30
+2024,89,B29,Sao Tomean,Black/African American,31
+2024,157,B97,Senegalese,Black/African American,202
+2024,105,B45,Seychellois/Seychelloise,Black/African American,38
+2024,158,B98,Sierra Leonean,Black/African American,146
+2024,106,B46,Somali,Black/African American,2924
+2024,141,B81,South African,Black/African American,321
+2024,143,B83,South African Write in,Black/African American,120
+2024,133,B73,South Georgia and the South Sandwich Islands,Black/African American,38
+2024,107,B47,South Sudanese,Black/African American,149
+2024,108,B48,Sudanese,Black/African American,337
+2024,134,B74,Surinamese,Black/African American,49
+2024,142,B82,Swazi,Black/African American,41
+2024,110,B50,Tanzanian (United Republic of Tanzania),Black/African American,202
+2024,159,B99,Togolese,Black/African American,106
+2024,109,B49,Ugandan,Black/African American,201
+2024,135,B75,Uruguayan,Black/African American,74
+2024,136,B76,Venezuelan,Black/African American,883
+2024,160,C01,West African Write in,Black/African American,243
+2024,111,B51,Zambian,Black/African American,81
+2024,112,B52,Zimbabwean,Black/African American,87
+2024,265,P01,Carolinian,Native Hawaiian/Other Pacific Islander,209
+2024,266,P02,Chamorro,Native Hawaiian/Other Pacific Islander,5355
+2024,267,P03,Chuukese,Native Hawaiian/Other Pacific Islander,1663
+2024,268,P04,Fijian,Native Hawaiian/Other Pacific Islander,873
+2024,269,P05,i-Kiribati/Gilbertese,Native Hawaiian/Other Pacific Islander,71
+2024,270,P06,Kosraean,Native Hawaiian/Other Pacific Islander,416
+2024,271,P07,Maori,Native Hawaiian/Other Pacific Islander,153
+2024,272,P08,Marshallese,Native Hawaiian/Other Pacific Islander,2822
+2024,273,P09,Native Hawaiian,Native Hawaiian/Other Pacific Islander,4068
+2024,264,P00,Native Hawaiian/Other Pacific Islander,Native Hawaiian/Other Pacific Islander,10001
+2024,274,P10,Ni-Vanuatu,Native Hawaiian/Other Pacific Islander,36
+2024,285,P21,Pacific Islander Write in,Native Hawaiian/Other Pacific Islander,3858
+2024,275,P11,Palauan,Native Hawaiian/Other Pacific Islander,488
+2024,276,P12,Papuan,Native Hawaiian/Other Pacific Islander,39
+2024,277,P13,Pohpeian,Native Hawaiian/Other Pacific Islander,218
+2024,278,P14,Samoan,Native Hawaiian/Other Pacific Islander,8799
+2024,279,P15,Solomon Islander,Native Hawaiian/Other Pacific Islander,50
+2024,280,P16,Tahitian,Native Hawaiian/Other Pacific Islander,98
+2024,281,P17,Tokelauan,Native Hawaiian/Other Pacific Islander,148
+2024,282,P18,Tongan,Native Hawaiian/Other Pacific Islander,1396
+2024,283,P19,Tuvaluan,Native Hawaiian/Other Pacific Islander,40
+2024,284,P20,Yapese,Native Hawaiian/Other Pacific Islander,363
+2024,170,W08,Algerian,White,167
+2024,171,W09,Amazigh or Berber,White,88
+2024,172,W10,Arab or Arabic,White,1356
+2024,173,W11,Assyrian,White,76
+2024,174,W12,Bahraini,White,36
+2024,175,W13,Bedouin,White,36
+2024,163,W01,Bosnian,White,606
+2024,176,W14,Chaldean,White,38
+2024,177,W15,Copt,White,74
+2024,178,W16,Druze,White,41
+2024,169,W07,Eastern European Write in,White,3883
+2024,179,W17,Egyptian,White,897
+2024,180,W18,Emirati,White,40
+2024,164,W02,Herzegovinian,White,160
+2024,181,W19,Iranian,White,1166
+2024,182,W20,Iraqi,White,1138
+2024,183,W21,Israeli,White,705
+2024,184,W22,Jordanian,White,369
+2024,287,W23,Kurdish,White,185
+2024,288,W37,Kuwaiti,White,43
+2024,186,W24,Lebanese,White,586
+2024,187,W25,Libyan,White,222
+2024,196,W34,Middle Eastern Write in,White,1832
+2024,188,W26,Moroccan,White,353
+2024,197,W35,North African Write in,White,297
+2024,189,W27,Omani,White,35
+2024,190,W28,Palestinian,White,435
+2024,165,W03,Polish,White,2357
+2024,191,W29,Qatari,White,38
+2024,166,W04,Romanian,White,1342
+2024,167,W05,Russian,White,5416
+2024,192,W30,Saudi Arabian,White,168
+2024,193,W31,Syrian,White,429
+2024,194,W32,Tunisian,White,86
+2024,168,W06,Ukrainian,White,8889
+2024,162,W00,White,White,732442
+2024,286,W36,White Write in,White,74214
+2024,195,W33,Yemeni,White,206
